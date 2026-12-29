@@ -10,6 +10,7 @@
 		<li>1.4</li>
 		<li>1.5</li>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
 	<packageId>Maaxar.DubsSkylights.glasslights.patch</packageId>
 	<modDependencies>
@@ -60,6 +61,8 @@ Version 0.1.5.1 - Merged pull request from Rogue to fix error with Biomes Cavern
 Version 0.1.6.0 - Updated for RimWorld version 1.6.
 
 Version 0.1.6.1 - Added loadAfter tag to About.xml for ReBuild.COTR.DoorsAndCorners.
+
+Version 0.1.7.0 - Updated for RimWorld version 1.7.
 
 	</description>
 </ModMetaData>
